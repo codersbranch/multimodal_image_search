@@ -192,8 +192,8 @@ def search_by_text(
 # -----------------------
 def search_by_image(
     image,
-    top_k=3,
-    threshold=0.7
+    top_k=5,
+    threshold=0.2
 ):
 
     image = preprocess(
